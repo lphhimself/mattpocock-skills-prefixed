@@ -1,19 +1,19 @@
 {
   "name": "mattpocock-skills",
   "skills": [
-    "./skills/engineering/diagnose",
-    "./skills/engineering/grill-with-docs",
-    "./skills/engineering/triage",
-    "./skills/engineering/improve-codebase-architecture",
-    "./skills/engineering/setup-matt-pocock-skills",
-    "./skills/engineering/tdd",
-    "./skills/engineering/to-issues",
-    "./skills/engineering/to-prd",
-    "./skills/engineering/zoom-out",
-    "./skills/engineering/prototype",
-    "./skills/productivity/caveman",
-    "./skills/productivity/grill-me",
-    "./skills/productivity/handoff",
-    "./skills/productivity/write-a-skill"
+    "./skills/engineering/mattpocock-diagnose",
+    "./skills/engineering/mattpocock-grill-with-docs",
+    "./skills/engineering/mattpocock-triage",
+    "./skills/engineering/mattpocock-improve-codebase-architecture",
+    "./skills/engineering/mattpocock-setup-matt-pocock-skills",
+    "./skills/engineering/mattpocock-tdd",
+    "./skills/engineering/mattpocock-to-issues",
+    "./skills/engineering/mattpocock-to-prd",
+    "./skills/engineering/mattpocock-zoom-out",
+    "./skills/engineering/mattpocock-prototype",
+    "./skills/productivity/mattpocock-caveman",
+    "./skills/productivity/mattpocock-grill-me",
+    "./skills/productivity/mattpocock-handoff",
+    "./skills/productivity/mattpocock-write-a-skill"
   ]
 }
